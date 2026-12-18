@@ -1,0 +1,12 @@
+{
+  "name": "figma-console",
+  "version": "1.0.0",
+  "description": "Connect Codex to Figma Desktop through Southleft's local Figma Console MCP server to inspect layers, check spacing, and edit designs.",
+  "homepage": "https://github.com/southleft/figma-console-mcp",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Figma Console",
+    "shortDescription": "Inspect and edit designs in Figma Desktop"
+  }
+}

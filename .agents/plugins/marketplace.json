@@ -1,0 +1,17 @@
+{
+  "name": "azpelo",
+  "plugins": [
+    {
+      "name": "figma-console",
+      "source": {
+        "source": "local",
+        "path": "./plugins/figma-console"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
